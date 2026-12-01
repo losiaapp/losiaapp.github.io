@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://losiaapp.github.io/</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://losiaapp.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://losiaapp.github.io/en/"/>
+    <loc>https://losia.app/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/"/>
   </url>
   <url>
-    <loc>https://losiaapp.github.io/en/</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://losiaapp.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://losiaapp.github.io/en/"/>
+    <loc>https://losia.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/"/>
   </url>
   <url>
-    <loc>https://losiaapp.github.io/gizlilik/</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://losiaapp.github.io/gizlilik/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://losiaapp.github.io/en/privacy/"/>
+    <loc>https://losia.app/gizlilik/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
   </url>
   <url>
-    <loc>https://losiaapp.github.io/en/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://losiaapp.github.io/gizlilik/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://losiaapp.github.io/en/privacy/"/>
+    <loc>https://losia.app/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
   </url>
 </urlset>

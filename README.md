@@ -1,8 +1,9 @@
 # Losia website
 
 The website of Losia, a skincare routine and product shelf app for Android:
-https://losiaapp.github.io/ (repository `losiaapp/losiaapp.github.io`; the old address
-kaanbulut22.github.io/losia-site/ redirects here)
+https://losia.app/ (custom domain on GitHub Pages, repository
+`losiaapp/losiaapp.github.io`; losiaapp.github.io and the old address
+kaanbulut22.github.io/losia-site/ redirect here)
 
 Plain HTML, CSS and JavaScript, served by GitHub Pages. No build step, no
 trackers; the fonts (Fraunces, Instrument Sans) are self-hosted.

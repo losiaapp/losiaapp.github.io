@@ -2,7 +2,7 @@
 
 **Kullanıcıya HER ZAMAN Türkçe yaz:** ara bilgilendirmeler, açıklamalar, son mesajlar dahil. (Kod, dosya adları ve commit mesajları İngilizce kalır.)
 
-Site: https://losiaapp.github.io/ (GitHub Pages, `losiaapp/losiaapp.github.io`; 2026-11-06'da `kaanbulut22/losia-site`'tan taşındı, eski depo yalnızca yönlendirir). Düz HTML/CSS/JS; build adımı, izleyici, dış yazı tipi yok. Ayrıntılar: [README.md](README.md).
+Site: https://losia.app/ (GitHub Pages, `losiaapp/losiaapp.github.io`; alan adı 2026-12-01'de Cloudflare Registrar'dan alındı, DNS Cloudflare'de: GitHub Pages A/AAAA + `www` CNAME, proxy kapalı; `losiaapp.github.io` buraya yönlenir; `CNAME` dosyasını silme; 2026-11-06'da `kaanbulut22/losia-site`'tan taşındı, eski depo yalnızca yönlendirir). Düz HTML/CSS/JS; build adımı, izleyici, dış yazı tipi yok. Ayrıntılar: [README.md](README.md).
 
 ## Losia projeleri (birbirine bağlı)
 Losia üç klasörde, üç ayrı Claude oturumunda yürüyor. Amaç: kullanıcı aynı soruya iki kez cevap vermesin.
