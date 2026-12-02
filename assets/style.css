@@ -166,6 +166,85 @@ a {
   color: var(--ink-soft);
 }
 
+/* Privacy pages: the language pill opens a list of every language. */
+.lang-menu {
+  position: relative;
+  font-size: 13px;
+}
+
+.lang-menu summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  list-style: none;
+  cursor: pointer;
+}
+
+.lang-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-menu summary svg {
+  width: 9px;
+  height: 9px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  transition: transform 0.15s;
+}
+
+.lang-menu[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.lang-menu ul {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 20;
+  min-width: 200px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 14px 34px rgba(31, 26, 28, 0.12);
+}
+
+.masthead .lang-menu li a {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.masthead .lang-menu li a:hover {
+  background: var(--paper-deep);
+  color: var(--ink);
+}
+
+.lang-menu li small {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.masthead .lang-menu li a[aria-current] {
+  color: var(--rose);
+  font-weight: 600;
+}
+
 /* ---------- Hero ---------- */
 
 .hero {

@@ -15,10 +15,117 @@
     <loc>https://losia.app/gizlilik/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
   </url>
   <url>
     <loc>https://losia.app/en/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://losia.app/es/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://losia.app/fr/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://losia.app/de/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://losia.app/pt/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://losia.app/ja/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://losia.app/id/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://losia.app/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://losia.app/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://losia.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://losia.app/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://losia.app/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://losia.app/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://losia.app/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://losia.app/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://losia.app/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://losia.app/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://losia.app/en/privacy/"/>
   </url>
 </urlset>
