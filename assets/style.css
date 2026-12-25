@@ -1266,6 +1266,24 @@ figcaption i {
   font-size: 15px;
 }
 
+.footer-cols.three {
+  grid-column: 7 / span 6;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+}
+
+@media (max-width: 960px) {
+  .footer-cols.three {
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr 1fr;
+    justify-content: stretch;
+  }
+
+  .footer-cols.three > div:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
 .footer-cols h4 {
   margin: 0 0 10px;
   color: var(--ink-soft);

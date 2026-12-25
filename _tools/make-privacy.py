@@ -16,7 +16,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 DOCS = Path(ARGS[0]) if ARGS else Path("D:/losia/docs")
-VERSION = "20261225"  # keep in step with the ?v= tag on the other pages
+VERSION = "20261225b"  # keep in step with the ?v= tag on the other pages
 
 # code, html lang, native name, page path from the site root
 LANGS = [
